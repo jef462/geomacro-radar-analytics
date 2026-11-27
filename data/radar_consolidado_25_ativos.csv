@@ -1,0 +1,26 @@
+rank_12m,modulo,nome_ativo,retorno_ciclo_pct,retorno_12m_pct,volatilidade_anual_pct,regime_tendencia
+1,4. Comércio & Consumo,Frete_Maritimo_Global,828.58,60.65,64.64,GANHANDO VALOR (Alta Forte)
+2,1. Economia Global,Petroleo_Brent,39.03,47.4,43.81,EM TRANSICAO / PRESSAO
+3,3. Agronegócio,Acucar_Global,39.68,23.0,27.94,GANHANDO VALOR (Alta Moderada)
+4,2. Indústria & Tech,Semicondutores_Chips,506.08,21.88,38.49,EM TRANSICAO / PRESSAO
+5,4. Comércio & Consumo,Consumo_Basico_Defensivo,67.24,20.3,13.42,GANHANDO VALOR (Alta Forte)
+6,1. Economia Global,Juros_EUA_10Anos,157.6,16.2,52.85,GANHANDO VALOR (Alta Moderada)
+7,2. Indústria & Tech,Aco_Siderurgia,195.38,13.49,32.33,PERDENDO VALOR (Baixa Forte)
+8,1. Economia Global,Ibovespa_Brasil,49.11,11.77,23.98,EM TRANSICAO / PRESSAO
+9,3. Agronegócio,Soja_Graos,31.74,10.6,20.87,GANHANDO VALOR (Alta Moderada)
+10,2. Indústria & Tech,Cobre_Industrial,93.45,7.37,26.98,EM TRANSICAO / PRESSAO
+11,3. Agronegócio,Trigo_Seguranca_Alimentar,0.94,7.25,33.22,EM TRANSICAO / PRESSAO
+12,1. Economia Global,Dolar_Real,44.96,7.06,16.02,GANHANDO VALOR (Alta Forte)
+13,4. Comércio & Consumo,Varejo_EUA_XRT,17.46,5.84,26.75,GANHANDO VALOR (Alta Forte)
+14,4. Comércio & Consumo,Ecommerce_Global_AMZN,46.24,5.19,34.83,EM TRANSICAO / PRESSAO
+15,1. Economia Global,SP500_EUA,120.48,4.91,19.94,EM TRANSICAO / PRESSAO
+16,1. Economia Global,Dolar_Index_Global,7.18,4.76,6.78,GANHANDO VALOR (Alta Forte)
+17,3. Agronegócio,Milho_Graos,12.32,3.84,26.76,EM TRANSICAO / PRESSAO
+18,2. Indústria & Tech,Defesa_Aeroespacial,92.53,1.54,26.25,PERDENDO VALOR (Baixa Forte)
+19,4. Comércio & Consumo,Varejo_Ecomm_Brasil,-95.48,-9.01,73.8,GANHANDO VALOR (Alta Forte)
+20,3. Agronegócio,Fertilizantes_Insumos,9.63,-12.68,49.73,PERDENDO VALOR (Baixa Forte)
+21,1. Economia Global,Ouro_Protecao,136.03,-14.69,19.06,PERDENDO VALOR (Baixa Forte)
+22,2. Indústria & Tech,Litio_Baterias,100.4,-15.25,34.98,PERDENDO VALOR (Baixa Forte)
+23,4. Comércio & Consumo,Varejo_Moda_Brasil,-62.29,-30.65,44.87,PERDENDO VALOR (Baixa Forte)
+24,3. Agronegócio,Cafe_Arabica,116.88,-33.45,37.22,PERDENDO VALOR (Baixa Forte)
+25,2. Indústria & Tech,Uranio_Energia_Nuclear,211.88,-35.18,42.94,PERDENDO VALOR (Baixa Forte)

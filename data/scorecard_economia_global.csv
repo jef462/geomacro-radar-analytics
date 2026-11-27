@@ -1,0 +1,8 @@
+ativo,cotacao_atual,retorno_2020_2026_pct,retorno_12m_pct,volatilidade_anual_pct,drawdown_max_pct,regime_tendencia
+Petroleo_Brent,92.11,39.03,47.4,43.81,-71.95,EM TRANSICAO / PRESSAO
+Juros_EUA_10Anos,4.85,157.6,16.2,52.85,-73.49,GANHANDO VALOR (Alta Moderada)
+Ibovespa_Brasil,176799.84,49.11,11.77,23.98,-46.82,EM TRANSICAO / PRESSAO
+Dolar_Real,5.82,44.96,7.06,16.02,-22.12,GANHANDO VALOR (Alta Forte)
+SP500_EUA,7182.78,120.48,4.91,19.94,-33.92,EM TRANSICAO / PRESSAO
+Dolar_Index_Global,103.81,7.18,4.76,6.78,-15.68,GANHANDO VALOR (Alta Forte)
+Ouro_Protecao,3598.3,136.03,-14.69,19.06,-33.9,PERDENDO VALOR (Baixa Forte)

@@ -1,0 +1,7 @@
+setor_ativo,cotacao_atual,retorno_2020_2026_pct,retorno_12m_pct,volatilidade_anual_pct,drawdown_max_pct,regime_tendencia
+Semicondutores_Chips,422.46,506.08,21.88,38.49,-45.3,EM TRANSICAO / PRESSAO
+Aco_Siderurgia,90.42,195.38,13.49,32.33,-52.54,PERDENDO VALOR (Baixa Forte)
+Cobre_Industrial,5.48,93.45,7.37,26.98,-34.87,EM TRANSICAO / PRESSAO
+Defesa_Aeroespacial,68.77,92.53,1.54,26.25,-51.0,PERDENDO VALOR (Baixa Forte)
+Litio_Baterias,52.86,100.4,-15.25,34.98,-65.91,PERDENDO VALOR (Baixa Forte)
+Uranio_Energia_Nuclear,27.71,211.88,-35.18,42.94,-56.66,PERDENDO VALOR (Baixa Forte)

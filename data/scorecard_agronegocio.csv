@@ -1,0 +1,7 @@
+commodity_ativo,cotacao_atual,retorno_2020_2026_pct,retorno_12m_pct,volatilidade_anual_pct,drawdown_max_pct,regime_tendencia
+Acucar_Global,18.34,39.68,23.0,27.94,-52.38,GANHANDO VALOR (Alta Moderada)
+Soja_Graos,1244.0,31.74,10.6,20.87,-46.93,GANHANDO VALOR (Alta Moderada)
+Trigo_Seguranca_Alimentar,565.5,0.94,7.25,33.22,-65.27,EM TRANSICAO / PRESSAO
+Milho_Graos,439.75,12.32,3.84,26.76,-55.76,EM TRANSICAO / PRESSAO
+Fertilizantes_Insumos,20.35,9.63,-12.68,49.73,-75.05,PERDENDO VALOR (Baixa Forte)
+Cafe_Arabica,275.65,116.88,-33.45,37.22,-44.32,PERDENDO VALOR (Baixa Forte)
